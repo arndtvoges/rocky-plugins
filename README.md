@@ -58,6 +58,10 @@ let build agents commit, keep the owner's personal data out of product text.
   `references/project-setup.md` describes what it relies on and offers to set up what's missing. A deploy procedure
   is only needed if you want Claude to deploy.
 
+## Author
+
+Built by [Arndt Voges](https://arndtvoges.com/).
+
 ## License
 
 MIT
